@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cashpaid Virgo - Premium Barber</title>
+<style>
+* {margin:0; padding:0; box-sizing:border-box; font-family:Arial, sans-serif;}
+body {background:#111; color:#fff; line-height:1.6;}
+
+header {
+  background:#000; 
+  padding:30px 20px; 
+  text-align:center; 
+  border-bottom:4px solid #D4AF37;
+}
+header h1 {color:#D4AF37; font-size:32px; letter-spacing:2px;}
+header p {color:#ccc; margin-top:5px;}
+
+section {padding:50px 20px; max-width:800px; margin:auto; text-align:center;}
+h2 {color:#D4AF37; font-size:28px; margin-bottom:20px;}
+
+.hero p {font-size:18px; color:#ddd; margin:15px 0;}
+
+.btn {
+  display:inline-block;
+  background:#D4AF37;
+  color:#111;
+  padding:15px 35px;
+  border-radius:5px;
+  text-decoration:none;
+  font-weight:bold;
+  font-size:18px;
+  margin-top:20px;
+}
+.btn:hover {background:#fff;}
+
+.price-box {margin-top:30px; border:2px solid #D4AF37; border-radius:8px; padding:20px;}
+.price-item {
+  display:flex; 
+  justify-content:space-between; 
+  padding:15px 0; 
+  border-bottom:1px solid #333;
+  font-size:18px;
+}
+.price-item:last-child {border-bottom:none;}
+.price-item span:last-child {color:#D4AF37; font-weight:bold;}
+
+footer {
+  background:#000; 
+  text-align:center; 
+  padding:25px; 
+  margin-top:40px; 
+  border-top:4px solid #D4AF37;
+  color:#888;
+}
+
+@media(max-width:600px){
+  header h1 {font-size:24px;}
+  h2 {font-size:22px;}
+  .btn {padding:12px 25px; font-size:16px;}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>CASHPAID VIRGO</h1>
+  <p>Premium Barber Shop | Owode after Yodi, Osun State</p>
+</header>
+
+<section class="hero">
+  <h2>Sharp Cuts. Clean Fades.</h2>
+  <p>Book your slot and step in fresh</p>
+  <a href="https://wa.me/2349043399602" class="btn">Book on WhatsApp</a>
+</section>
+
+<section class="services">
+  <h2>Services & Prices</h2>
+  <div class="price-box">
+    <div class="price-item"><span>shape/span><span>₦1,000</span></div>
+    <div class="price-item"><span>shape + Beard</span><span>₦1,500</span></div>
+    <div class="price-item"><span>hair cut<span><span>₦2,000</span></div>
+    <div class="price-item"><span> children hair cut </span><span>1000</span></div>
+  </div>
+</sectispanection class="about">
+  <h2>Why Choose Us</h2>
+  <p>10+ years experience. Premium tools. Matured service for kings. Open Mon-Sun 8am-9pm</p>
+</section>
+
+<footer>
+  <p>© 2026 Cashpaid Virgo | Owode after Yodi, Osun State</p>
+</footer>
+
+</body>
+</html>
